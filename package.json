@@ -160,5 +160,10 @@
   },
   "dependencies": {
     "typescript": "^6.0.3"
+  },
+  "overrides": {
+    "@vscode/test-cli": {
+      "mocha": "^11.7.6"
+    }
   }
 }
