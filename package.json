@@ -159,7 +159,7 @@
     "prettier": "^3.10.3"
   },
   "dependencies": {
-    "typescript": "^6.0.3"
+    "typescript": "^7.1.2"
   },
   "overrides": {
     "@vscode/test-cli": {
